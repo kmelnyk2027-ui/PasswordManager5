@@ -1,0 +1,7 @@
+*.db
+build*/
+CMakeLists.txt.user
+*.user
+*.creator
+*.files
+*.includes
